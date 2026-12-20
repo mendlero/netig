@@ -1,0 +1,7 @@
+#:schema https://json.schemastore.org/rust-toolchain.json
+
+[toolchain]
+channel = "stable"
+components = ["rustfmt", "clippy"]
+targets = ["x86_64-unknown-linux-gnu", "x86_64-pc-windows-msvc"]
+profile = "minimal"

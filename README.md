@@ -17,3 +17,4 @@ The mvp will only include wifi listening capabilities and provide a basic user i
   3. **Connection**: between 2 devices (routers/endpoint computers) on the internet
 - ciphen all artificats collected in recording to a central orchastrator who will in turn be in charge of keeping data on the above entities
 - make an application that consumes this data and presents it in a nice ui. may have minimal configuration powers
+- Availablity only in Linux.
